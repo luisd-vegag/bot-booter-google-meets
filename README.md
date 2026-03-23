@@ -79,7 +79,7 @@ This should return `"available"`. If it returns `"unavailable"`, see the [Gemini
 1. Open `chrome://extensions`
 2. Enable **Developer mode** (toggle in the top right)
 3. Click **Load unpacked**
-4. Select the `meet-bot-detector` folder
+4. Select the `bot-booter-google-meets` folder
 
 The extension icon will appear in your toolbar. Join a Google Meet call and let Bot Booter do its thing! 🥾
 
@@ -128,7 +128,7 @@ Unlike v1, this version uses **no hardcoded regex patterns**. All classification
 ## File Structure
 
 ```
-meet-bot-detector/
+bot-booter-google-meets/
 +-- manifest.json          # MV3 extension manifest
 +-- content.js             # In-page UI + participant monitoring (injected into Meet)
 +-- background.js          # Service worker with Gemini Nano AI classification
